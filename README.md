@@ -1,6 +1,4 @@
-## Hi there 👋
 
-<!--
 # Hi, I'm Li Zetao 👋
 
 ### Digital Technologies Student | Applied AI | Software Engineering | Data Science
@@ -96,6 +94,3 @@ I'm interested in technology, research, open-source projects, and opportunities 
 
 Feel free to explore my repositories and follow my learning journey!
 
----
-
-*Building, learning, and improving — one project at a time.*
